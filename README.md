@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mustafa Tantawy 
 
-<!--
-**mustafatantawy38/mustafatantawy38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at **Nile University**, passionate about software development and building practical solutions.
 
-Here are some ideas to get you started:
+### About Me
+- Flutter Developer with experience building cross-platform mobile applications.
+- Currently learning **C# and .NET Backend Development**.
+- Studying Computer Science at Nile University.
+- Interested in software engineering, problem-solving, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+- **Languages:** C, C++, Java, Python, Dart, C#
+- **Mobile Development:** Flutter, Bloc
+- **Backend:** ASP.NET Core, REST APIs, SQL
+- **Tools:** Git, GitHub, VS Code, Visual Studio
+
+### Connect With Me
+- **LinkedIn:** [Your LinkedIn Profile](www.linkedin.com/in/mustafa-tantawy-530b832a5)
+- **GitHub:** [@mustafatantawy38](https://github.com/mustafatantawy38)
+- **Location:** Cairo, Egypt
+
+---
+
+*Always learning, building, and improving.* 

@@ -15,7 +15,7 @@ I'm a Computer Science student at **Nile University**, passionate about software
 - **Tools:** Git, GitHub, VS Code, Visual Studio
 
 ### Connect With Me
-- **LinkedIn:** [Your LinkedIn Profile](www.linkedin.com/in/mustafa-tantawy-530b832a5)
+- **LinkedIn:** [Visit my LinkedIn Profile](www.linkedin.com/in/mustafa-tantawy-530b832a5)
 - **GitHub:** [@mustafatantawy38](https://github.com/mustafatantawy38)
 - **Location:** Cairo, Egypt
 
